@@ -24,3 +24,6 @@ Exit check met: distance questions 5/5; MCP matches direct.
 - 6 new held-out (3 distance, 3 multi-step), run once: **4 of 6**. Failures: the model added correct tool results wrongly (280,000 vs 180,000), and it skipped `lease_left_months` on compare_price.
 
 The 27B model on the 5090 is untested (waiting for the Whisperwick batch to end; free from about 06:00 SGT).
+
+## Data fix after review (2026-10-21)
+LRT stations had been counted as MRT, and "ST." (saint) was read as street. Both fixed. Held-out q_multi_step_006 changed expected value (40,556 to 50,000, MRT only); the agent was rerun on it once and answers 50,000. 9,477 of 9,496 recent blocks are now located.
