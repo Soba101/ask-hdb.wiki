@@ -10,6 +10,6 @@ Repo: https://github.com/Soba101/ask-hdb · Board: https://github.com/users/Soba
 - Week 3 eval set and baseline: done (PRs #5, #6)
 - Week 4 places and MCP: in progress (draft PR #8). Block geocoding running; MCP server built.
 - Week 4b BTO (rules, launch info, map): planned, needs a plan first
-- Weeks 5 and 6: trust features, then UI and ship
+- Weeks 5 and 6: trust features, then the web app (FastAPI + front end with chat and a 3D map) and ship
 
 See [[Findings]] and [[Run Results]].
