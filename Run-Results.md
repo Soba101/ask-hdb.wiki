@@ -1,12 +1,26 @@
 # Run Results
 
-9B model (qwen3.5, MacBook), 40 dev questions, 2026-10-20. Full detail: docs/eval-results.md in the repo.
+9B model (qwen3.5, MacBook). Full detail and every failure: docs/eval-results.md in the repo.
 
+## Week 3 (40 dev questions, 2026-10-20)
 | Condition | Number | Verdict | Refusal | Grounding |
 |---|---|---|---|---|
 | LLM only | 0% | 10% | 0% | 0% |
 | Agent, first run | 92.3% | 40.0% | 50.0% | 85.7% |
 | Agent, after four fix rounds | 100% | 90% | 100% | 76.5% |
 
-Held-out (10 questions, run once): 9 of 10 (8 of 10 before a scorer correction). The held-out set is now spent.
-The 27B model on the 5090 is untested.
+## Week 4 (52 dev questions, 2026-10-21): direct tools vs MCP
+| Run | Tools | Pass | Number | Verdict | Refusal |
+|---|---|---|---|---|---|
+| 1, before fixes | direct | 47/52 | 86.8% | 100% | 100% |
+| 1, before fixes | MCP | 49/52 | 92.1% | 100% | 100% |
+| 2, after fixes | direct | 50/52 | 97.4% | 90% | 100% |
+| 2, after fixes | MCP | 51/52 | 97.4% | 100% | 100% |
+
+Exit check met: distance questions 5/5; MCP matches direct.
+
+## Held-out
+- 10 old held-out (spent in week 3), rerun on the week 4 code: 10 of 10.
+- 6 new held-out (3 distance, 3 multi-step), run once: **4 of 6**. Failures: the model added correct tool results wrongly (280,000 vs 180,000), and it skipped `lease_left_months` on compare_price.
+
+The 27B model on the 5090 is untested (waiting for the Whisperwick batch to end; free from about 06:00 SGT).

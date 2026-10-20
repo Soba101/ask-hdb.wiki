@@ -7,3 +7,10 @@ Key lessons so far
 - Returning an error for a missing field did not work; the model asked the user for facts they had already given (run 2 regression).
 - Scoring code needs the same review as the agent: a first scorer gave false passes (decline words, "yes" matching a "No" answer, any number in an answer).
 - OneMap search works without a token today but warns it will need one.
+
+Added 2026-10-21
+- The model does arithmetic wrongly on multi-step answers (held-out q_multi_step_002): needs a calculate tool.
+- It keeps skipping optional tool fields (as_of, category, lease_left_months). Required-but-nullable fields are the next candidate.
+- MCP returns the same results as direct tools.
+- 40 of 9,496 recent blocks could not be geocoded (mostly Towner Rd and St. George's Rd).
+- Board: https://github.com/users/Soba101/projects/11 (Backlog, Todo, In Progress, In Review, Done; Week and date fields).
