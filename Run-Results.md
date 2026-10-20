@@ -27,3 +27,9 @@ The 27B model on the 5090 is untested (waiting for the Whisperwick batch to end;
 
 ## Data fix after review (2026-10-21)
 LRT stations had been counted as MRT, and "ST." (saint) was read as street. Both fixed. Held-out q_multi_step_006 changed expected value (40,556 to 50,000, MRT only); the agent was rerun on it once and answers 50,000. 9,477 of 9,496 recent blocks are now located.
+
+## Week 4 fixes (2026-10-21)
+9B on the MacBook, direct tools: 52 dev 51/52 (97.4% number; the miss is a scorer limit), older held-out 16/16, **6 new held-out 6/6**. All 74 questions: 98.2% number, 100% verdict, 100% refusal, grounding 70.8%.
+Fixes: `calculate` tool (issue 32), required-but-nullable compare filters (issue 33), all 9,496 blocks located (issue 34), MCP safe environment (issue 35). A first try regressed price check 6/6 to 3/6 because the model wrote the text "None"; fixed for every optional field.
+
+27B on the 5090 (user approved; Whisperwick coordinated; one call at a time): dev 50/52, held-out older 15/16, new 4/6 (all 74: 91.2% number). Not a fair comparison: the server has 8k tokens per slot and our first request is 6,664, so I used compact tool schemas, 1,200-token replies and 5-row lists. Two held-out grant questions were rejected on the first call (cause unverified, likely the 8k context).

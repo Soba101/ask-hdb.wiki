@@ -14,3 +14,9 @@ Added 2026-10-21
 - MCP returns the same results as direct tools.
 - 40 of 9,496 recent blocks could not be geocoded (mostly Towner Rd and St. George's Rd).
 - Board: https://github.com/users/Soba101/projects/11 (Backlog, Todo, In Progress, In Review, Done; Week and date fields).
+
+Added 2026-10-21 (week 4 fixes)
+- A required field fixes a skipped optional field, but the model then writes the text "None": accept it in code.
+- The calculate tool removes the model's own arithmetic from multi-step answers.
+- Small context servers (8k per slot) cannot hold 10 tools of schema plus tool results; a larger per-slot context is needed for a fair 27B comparison.
+- A 'last number counts' scorer rule looks natural but breaks the false-pass guards; keep first-number plus the '=' rule.
