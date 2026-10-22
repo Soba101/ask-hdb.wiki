@@ -8,8 +8,9 @@ Repo: https://github.com/Soba101/ask-hdb · Board: https://github.com/users/Soba
 - Week 1 data and rules: done (PR #1)
 - Week 2 first agent: done (PR #3)
 - Week 3 eval set and baseline: done (PRs #5, #6)
-- Week 4 places and MCP: in progress (draft PR #8). Block geocoding running; MCP server built.
-- Week 4b BTO (rules, launch info, map): plan drafted (PR 37), scope extended to appreciation history and illustrative scenarios (3 phases), waiting for approval
-- Weeks 5 and 6: trust features, then the web app (FastAPI + front end with chat and a 3D map) and ship
+- Week 4 places and MCP: done (PR #8, fixes in #36)
+- Week 4b BTO: done (PRs #39-#47): rules, launch data, history, planned rail lines, scenarios
+- Week 5 trust features: done (PRs #45, #46, #48): grounding check, profile confirmation. Deferred: supervisor graph, RAG
+- Week 6: the web app (FastAPI + front end with chat and a 3D map), tracing, ship
 
 See [[Findings]] and [[Run Results]].

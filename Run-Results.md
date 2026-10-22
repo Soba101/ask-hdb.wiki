@@ -33,3 +33,8 @@ LRT stations had been counted as MRT, and "ST." (saint) was read as street. Both
 Fixes: `calculate` tool (issue 32), required-but-nullable compare filters (issue 33), all 9,496 blocks located (issue 34), MCP safe environment (issue 35). A first try regressed price check 6/6 to 3/6 because the model wrote the text "None"; fixed for every optional field.
 
 27B on the 5090 (user approved; Whisperwick coordinated; one call at a time): dev 50/52, held-out older 15/16, new 4/6 (all 74: 91.2% number). Not a fair comparison: the server has 8k tokens per slot and our first request is 6,664, so I used compact tool schemas, 1,200-token replies and 5-row lists. Two held-out grant questions were rejected on the first call (cause unverified, likely the 8k context).
+
+## Weeks 4b and 5 (2026-10-22/23)
+9B on the MacBook, direct tools, 72 dev questions, two runs each: agent 94.1% and 96.1% number, full (with the profile confirmation step) 94.1% and 94.1%, grounding 100% in all four. Full equals agent within the run-to-run spread; it costs about 3% more tokens. Verdict 93-100%, refusal 86-100%.
+New tools: bto_history (past launch ranges against later resale) and rail_plans (planned MRT lines from a dated LTA factsheet). A review fix that lowercased the confirmation text broke every eligibility question under full until PR #48. Held-out run (30, once): 24/30.
+Still failing in most runs: q_multi_step_005, q_scenario_002, q_refuse_008, q_grants_010 (the grounding check replaces a correct answer containing an untraceable "80").
