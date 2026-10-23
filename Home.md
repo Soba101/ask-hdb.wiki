@@ -11,6 +11,6 @@ Repo: https://github.com/Soba101/ask-hdb · Board: https://github.com/users/Soba
 - Week 4 places and MCP: done (PR #8, fixes in #36)
 - Week 4b BTO: done (PRs #39-#47): rules, launch data, history, planned rail lines, scenarios
 - Week 5 trust features: done (PRs #45, #46, #48): grounding check, profile confirmation. Deferred: supervisor graph, RAG
-- Week 6: the web app (FastAPI + front end with chat and a 3D map), tracing, ship
+- Week 6: web app in progress: map-first page merged (PRs #52-#56). Left: price and lease layers, Docker, tracing, deploy, README
 
 See [[Findings]] and [[Run Results]].

@@ -38,3 +38,6 @@ Fixes: `calculate` tool (issue 32), required-but-nullable compare filters (issue
 9B on the MacBook, direct tools, 72 dev questions, two runs each: agent 94.1% and 96.1% number, full (with the profile confirmation step) 94.1% and 94.1%, grounding 100% in all four. Full equals agent within the run-to-run spread; it costs about 3% more tokens. Verdict 93-100%, refusal 86-100%.
 New tools: bto_history (past launch ranges against later resale) and rail_plans (planned MRT lines from a dated LTA factsheet). A review fix that lowercased the confirmation text broke every eligibility question under full until PR #48. Held-out run (30, once): 24/30.
 Still failing in most runs: q_multi_step_005, q_scenario_002, q_refuse_008, q_grants_010 (the grounding check replaces a correct answer containing an untraceable "80").
+
+## Week 6 map-first (2026-10-24)
+Eval bank 124 questions (85 dev, 38 held out); 18 new map and place questions. Dev re-runs after phase B on the 9B (Mac): map 9/9, refusal 11/11, distance 5/5, multi-step 6/7 (q_multi_step_005 failed before this work). Full dev run on the first phase B code: 90.0% number, because the new place lookup tool pulled the 9B off the distance filters on 3 multi-step questions; fixed by restricting the tool to one specific named place. No full dev run on the final code yet.
